@@ -45,12 +45,31 @@ static async Task RunAsync()
     // Set custom options
     WeatherForecastOptions options = new WeatherForecastOptions();
     options.Temperature_Unit = TemperatureUnitType.fahrenheit;
+    options.Latitude = 35.6895f; 
+    options.Longitude = 139.69171f; // For Tokyo
 
     // Make a new api call to get the current weather in tokyo
-    WeatherForecast weatherData = await client.QueryAsync("Tokyo");
+    WeatherForecast weatherData = await client.QueryAsync(options);
 
     // Output the current weather to console
     Console.WriteLine("Weather in Tokyo: " + weatherData.CurrentWeather.Temperature + "°F");
 }
 
+```
+### Get Latitude and Longitude Coordinates
+```cs
+using OpenMeteo;
+
+static void Main()
+{
+    OpenMeteo.OpenMeteoClient client = new OpenMeteo.OpenMeteoClient();
+    
+    // Create new geocodingOptions object for Tokyo
+    GeocodingOptions geocodingData = new GeocodingOptions("Tokyo");
+    
+    var apiResponse = await client.GetCityGeocodingDataAsync(geocodingData);
+    var cityData = apiResponse.Cities[0];
+    
+    Console.WriteLine(cityDataResults.Cities[0].Name + " is a city in " + cityDataResults.Cities[0].Country + " with a population of " + cityDataResults.Cities[0].Population + " people.");
+}
 ```
