@@ -68,8 +68,8 @@ static void Main()
     GeocodingOptions geocodingData = new GeocodingOptions("Tokyo");
     
     var apiResponse = await client.GetCityGeocodingDataAsync(geocodingData);
-    var cityData = apiResponse.Cities[0];
+    var cityData = apiResponse.Locations[0];
     
-    Console.WriteLine(cityDataResults.Cities[0].Name + " is a city in " + cityDataResults.Cities[0].Country + " with a population of " + cityDataResults.Cities[0].Population + " people.");
+    Console.WriteLine(cityData.Name + " is a city in " + cityData.Country + " with a population of " + cityData.Population + " people.");
 }
 ```
