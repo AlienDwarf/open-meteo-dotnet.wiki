@@ -71,5 +71,8 @@ static void Main()
     var cityData = apiResponse.Locations[0];
     
     Console.WriteLine(cityData.Name + " is a city in " + cityData.Country + " with a population of " + cityData.Population + " people.");
+    Console.WriteLine(cityData.Name + " coordinates are: " + cityData.Latitude + "/" + cityData.Longitude);
+    // Output: Tokyo is a city in Japan with a population of 8336599 people.
+    // Output: Tokyo coordinates are: 35.6895/139.69171
 }
 ```
