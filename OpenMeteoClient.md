@@ -6,7 +6,7 @@ Handles communication with the Open-Meteo API.
 ### Inheritance: OpenMeteoClient
 
 
-###### Namespace: OpenMeteo
+### Namespace: OpenMeteo
 
 
 Definition
@@ -16,11 +16,11 @@ public class OpenMeteoClient
 ```
 Constructors
 ------------
-##### Declaration
+### Declaration
 ```cs
 public OpenMeteoClient()
 ```
-##### Parameters
+### Parameters
 | Type | Name | Description |
 | ---- | ---- | ----------- |
 
@@ -31,16 +31,16 @@ Methods
 -------
 ### QueryAsync(string)
 Gets weather data of a given location
-##### Declaration
+#### Declaration
 ```cs
 public async Task<WeatherForecast?> QueryAsync(string location)
 ```
-##### Parameters
+#### Parameters
 | Type | Name | Description |
 | ---- | ---- | ----------- |
 | string | location | Name of the location to search for |
 
-##### Returns
+#### Returns
 | Type | Description |
 | ---- | ----------- |
 | Task<WeatherForecast?> | Awaitable Task of Weather data for the given location or `Task<null>` if there was an error |
@@ -49,16 +49,16 @@ public async Task<WeatherForecast?> QueryAsync(string location)
 
 ### QueryAsync(GeocodingOptions)
 Performs two GET-Requests (first geocoding api for latitude,longitude, then weather forecast) to get weather data of a location
-##### Declaration
+#### Declaration
 ```cs
 public async Task<WeatherForecast?> QueryAsync(GeocodingOptions options)
 ```
-##### Parameters
+#### Parameters
 | Type | Name | Description |
 | ---- | ---- | ----------- |
 | GeocodingOptions | options | Geocoding options |
 
-##### Returns
+#### Returns
 | Type | Description |
 | ---- | ----------- |
 | Task<WeatherForecast?> | Awaitable Task of Weather data for the given location or `Task<null>` if there was an error |
