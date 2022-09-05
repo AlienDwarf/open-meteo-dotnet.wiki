@@ -3,7 +3,7 @@ Class OpenMeteoClient
 
 Handles communication with the Open-Meteo API.
 
-###### Inheritance: OpenMeteoClient
+### Inheritance: OpenMeteoClient
 
 
 ###### Namespace: OpenMeteo
