@@ -7,6 +7,7 @@ Alphabethical listing of all classes:
 Air Quality APIs
 ----------------
 - [`AirQuality`](AirQuality)
+  - [`HourlyUnits`](AirQuality.HourlyUnits)
 - [`AirQualityOptions`](AirQualityOptions)
 
 Geocoding APIs
