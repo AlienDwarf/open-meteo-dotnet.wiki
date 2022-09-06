@@ -42,5 +42,26 @@ public float GenerationTime { get; set; }
 public int UtcOffset { get; set; }
 ```
 
+### Timezone
+#### Declaration
+```cs
+public string? Timezone { get; set; }
+```
 
-Work in progress...
+### TimezoneAbbreviation
+#### Declaration
+```cs
+public string? TimezoneAbbreviation { get; set; }
+```
+
+### Hourly
+#### Declaration
+```cs
+public HourlyValues? Hourly { get; set; }
+```
+
+### HourlyUnits
+#### Declaration
+```cs
+public Hourly_Units? Hourly_Units { get; set; }
+```
