@@ -10,7 +10,7 @@ This library uses [.NET Standard 2.1](https://docs.microsoft.com/en-us/dotnet/st
 
 | .Net Implementation | Version Support |
 |---------------------|-----------------|
-| .Net                | 5.0, 6.0        |
+| .Net                | 5.0, 6.0, 7.0   |
 | .Net Core           | 3.0, 3.1        |
 | Mono                | 6.4             |
 | Unity               | 2021.2          |
